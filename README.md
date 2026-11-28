@@ -67,9 +67,23 @@ Tests:
 python -m pytest tests -q
 ```
 
-## Scheduling
+## Automation
 
-Scheduling is intentionally not configured yet. Once a daily job is chosen (local launchd or GitHub Actions), point it at `python -m src.update` from this directory.
+A GitHub Actions workflow (`update-tickers.yml`) refreshes all three lists at **07:23 ET every weekday**. It runs the tests, executes `python -m src.update --no-sync`, and commits only when a CSV changes. The generated manifest is committed alongside those changes; unchanged runs produce no commit. CI does not sync `Valuation`.
+
+Trigger a refresh manually:
+
+```bash
+gh workflow run update-tickers.yml --repo jacobyglobal/TickerUniverse
+gh workflow run update-tickers.yml --repo jacobyglobal/TickerUniverse -f dry_run=true
+```
+
+GitHub automatically disables scheduled workflows in public repositories after 60 days without repository activity. Check the state and re-enable if needed:
+
+```bash
+gh workflow view "Update ticker lists" --repo jacobyglobal/TickerUniverse
+gh workflow enable "Update ticker lists" --repo jacobyglobal/TickerUniverse
+```
 
 ## Troubleshooting
 
