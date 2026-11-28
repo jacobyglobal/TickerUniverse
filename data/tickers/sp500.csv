@@ -1,0 +1,504 @@
+symbol,sector,hq_location,cik
+MMM,Industrials,"Saint Paul, Minnesota",66740
+AOS,Industrials,"Milwaukee, Wisconsin",91142
+ABT,Health Care,"North Chicago, Illinois",1800
+ABBV,Health Care,"North Chicago, Illinois",1551152
+ACN,Information Technology,"Dublin, Ireland",1467373
+ADBE,Information Technology,"San Jose, California",796343
+AMD,Information Technology,"Santa Clara, California",2488
+AES,Utilities,"Arlington, Virginia",874761
+AFL,Financials,"Columbus, Georgia",4977
+A,Health Care,"Santa Clara, California",1090872
+APD,Materials,"Upper Macungie Township, Pennsylvania",2969
+ABNB,Consumer Discretionary,"San Francisco, California",1559720
+AKAM,Information Technology,"Cambridge, Massachusetts",1086222
+ALB,Materials,"Charlotte, North Carolina",915913
+ARE,Real Estate,"Pasadena, California",1035443
+ALGN,Health Care,"Tempe, Arizona",1097149
+ALLE,Industrials,"Dublin, Ireland",1579241
+LNT,Utilities,"Madison, Wisconsin",352541
+ALL,Financials,"Northbrook, Illinois",899051
+GOOGL,Communication Services,"Mountain View, California",1652044
+GOOG,Communication Services,"Mountain View, California",1652044
+MO,Consumer Staples,"Richmond, Virginia",764180
+AMZN,Consumer Discretionary,"Seattle, Washington",1018724
+AMCR,Materials,"Warmley, Bristol, United Kingdom",1748790
+AEE,Utilities,"St. Louis, Missouri",1002910
+AEP,Utilities,"Columbus, Ohio",4904
+AXP,Financials,"New York City, New York",4962
+AIG,Financials,"New York City, New York",5272
+AMT,Real Estate,"Boston, Massachusetts",1053507
+AWK,Utilities,"Camden, New Jersey",1410636
+AMP,Financials,"Minneapolis, Minnesota",820027
+AME,Industrials,"Berwyn, Pennsylvania",1037868
+AMGN,Health Care,"Thousand Oaks, California",318154
+APH,Information Technology,"Wallingford, Connecticut",820313
+ADI,Information Technology,"Wilmington, Massachusetts",6281
+AON,Financials,"London, United Kingdom",315293
+APA,Energy,"Houston, Texas",1841666
+APO,Financials,"New York City, New York",1858681
+AAPL,Information Technology,"Cupertino, California",320193
+AMAT,Information Technology,"Santa Clara, California",6951
+APP,Communication Services,"Palo Alto, California",1751008
+APTV,Consumer Discretionary,"Schaffhausen, Switzerland",1521332
+ACGL,Financials,"Hamilton, Bermuda",947484
+ADM,Consumer Staples,"Chicago, Illinois",7084
+ARES,Financials,"Los Angeles, California",1176948
+ANET,Information Technology,"Santa Clara, California",1596532
+AJG,Financials,"Rolling Meadows, Illinois",354190
+AIZ,Financials,"Atlanta, Georgia",1267238
+T,Communication Services,"Dallas, Texas",732717
+ATO,Utilities,"Dallas, Texas",731802
+ADSK,Information Technology,"San Francisco, California",769397
+ADP,Industrials,"Roseland, New Jersey",8670
+AZO,Consumer Discretionary,"Memphis, Tennessee",866787
+AVY,Materials,"Mentor, Ohio",8818
+AXON,Industrials,"Scottsdale, Arizona",1069183
+BKR,Energy,"Houston, Texas",1701605
+BALL,Materials,"Broomfield, Colorado",9389
+BAC,Financials,"Charlotte, North Carolina",70858
+BAX,Health Care,"Deerfield, Illinois",10456
+BDX,Health Care,"Franklin Lakes, New Jersey",10795
+BRK.B,Financials,"Omaha, Nebraska",1067983
+BBY,Consumer Discretionary,"Richfield, Minnesota",764478
+TECH,Health Care,"Minneapolis, Minnesota",842023
+BIIB,Health Care,"Cambridge, Massachusetts",875045
+BLK,Financials,"New York City, New York",2012383
+BX,Financials,"New York City, New York",1393818
+XYZ,Financials,none,1512673
+BE,Industrials,"San Jose, California",1664703
+BNY,Financials,"New York City, New York",1390777
+BA,Industrials,"Arlington, Virginia",12927
+BKNG,Consumer Discretionary,"Norwalk, Connecticut",1075531
+BSX,Health Care,"Marlborough, Massachusetts",885725
+BMY,Health Care,"New York City, New York",14272
+AVGO,Information Technology,"Palo Alto, California",1730168
+BR,Industrials,"Lake Success, New York",1383312
+BRO,Financials,"Daytona Beach, Florida",79282
+BF.B,Consumer Staples,"Louisville, Kentucky",14693
+BG,Consumer Staples,"Chesterfield, Missouri",1996862
+BXP,Real Estate,"Boston, Massachusetts",1037540
+CHRW,Industrials,"Eden Prairie, Minnesota",1043277
+CDNS,Information Technology,"San Jose, California",813672
+CPT,Real Estate,"Houston, Texas",906345
+COF,Financials,"Tysons Corner, Virginia",927628
+CAH,Health Care,"Dublin, Ohio",721371
+CCL,Consumer Discretionary,"Miami, Florida",815097
+CARR,Industrials,"Palm Beach Gardens, Florida",1783180
+CVNA,Consumer Discretionary,"Tempe, Arizona",1690820
+CASY,Consumer Staples,"Ankeny, Iowa",726958
+CAT,Industrials,"Irving, Texas",18230
+CBOE,Financials,"Chicago, Illinois",1374310
+CBRE,Real Estate,"Dallas, Texas",1138118
+CDW,Information Technology,"Vernon Hills, Illinois",1402057
+COR,Health Care,"Conshohocken, Pennsylvania",1140859
+CNC,Health Care,"St. Louis, Missouri",1071739
+CNP,Utilities,"Houston, Texas",1130310
+CF,Materials,"Deerfield, Illinois",1324404
+CRL,Health Care,"Wilmington, Massachusetts",1100682
+SCHW,Financials,"Westlake, Texas",316709
+CHTR,Communication Services,"Stamford, Connecticut",1091667
+CVX,Energy,"Houston, Texas",93410
+CMG,Consumer Discretionary,"Newport Beach, California",1058090
+CB,Financials,"Zurich, Switzerland",896159
+CHD,Consumer Staples,"Ewing, New Jersey",313927
+CIEN,Information Technology,"Hanover, Maryland",936395
+CI,Health Care,"Bloomfield, Connecticut",1739940
+CINF,Financials,"Fairfield, Ohio",20286
+CTAS,Industrials,"Mason, Ohio",723254
+CSCO,Information Technology,"San Jose, California",858877
+C,Financials,"New York City, New York",831001
+CFG,Financials,"Providence, Rhode Island",759944
+CLX,Consumer Staples,"Oakland, California",21076
+CME,Financials,"Chicago, Illinois",1156375
+CMS,Utilities,"Jackson, Michigan",811156
+KO,Consumer Staples,"Atlanta, Georgia",21344
+CTSH,Information Technology,"Teaneck, New Jersey",1058290
+COHR,Information Technology,"Saxonburg, Pennsylvania",820318
+COIN,Financials,"New York City, New York",1679788
+CL,Consumer Staples,"New York City, New York",21665
+CMCSA,Communication Services,"Philadelphia, Pennsylvania",1166691
+FIX,Industrials,"Houston, Texas",1035983
+COP,Energy,"Houston, Texas",1163165
+ED,Utilities,"New York City, New York",1047862
+STZ,Consumer Staples,"Rochester, New York",16918
+CEG,Utilities,"Baltimore, Maryland",1868275
+COO,Health Care,"San Ramon, California",711404
+CPRT,Industrials,"Dallas, Texas",900075
+GLW,Information Technology,"Corning, New York",24741
+CPAY,Financials,"Atlanta, Georgia",1175454
+CSGP,Real Estate,"Washington, D.C.",1057352
+COST,Consumer Staples,"Issaquah, Washington",909832
+CRH,Materials,"Dublin, Ireland",849395
+CRWD,Information Technology,"Austin, Texas",1535527
+CCI,Real Estate,"Houston, Texas",1051470
+CSX,Industrials,"Jacksonville, Florida",277948
+CMI,Industrials,"Columbus, Indiana",26172
+CVS,Health Care,"Woonsocket, Rhode Island",64803
+DHR,Health Care,"Washington, D.C.",313616
+DRI,Consumer Discretionary,"Orlando, Florida",940944
+DDOG,Information Technology,"New York City, New York",1561550
+DVA,Health Care,"Denver, Colorado",927066
+DECK,Consumer Discretionary,"Goleta, California",910521
+DE,Industrials,"Moline, Illinois",315189
+DELL,Information Technology,"Round Rock, Texas",1571996
+DAL,Industrials,"Atlanta, Georgia",27904
+DVN,Energy,"Oklahoma City, Oklahoma",1090012
+DXCM,Health Care,"San Diego, California",1093557
+FANG,Energy,"Midland, Texas",1539838
+DLR,Real Estate,"Austin, Texas",1297996
+DG,Consumer Staples,"Goodlettsville, Tennessee",29534
+DLTR,Consumer Staples,"Chesapeake, Virginia",935703
+D,Utilities,"Richmond, Virginia",715957
+DPZ,Consumer Discretionary,"Ann Arbor, Michigan",1286681
+DASH,Consumer Discretionary,"San Francisco, California",1792789
+DOV,Industrials,"Downers Grove, Illinois",29905
+DOW,Materials,"Midland, Michigan",1751788
+DHI,Consumer Discretionary,"Arlington, Texas",882184
+DTE,Utilities,"Detroit, Michigan",936340
+DUK,Utilities,"Charlotte, North Carolina",1326160
+DD,Industrials,"Wilmington, Delaware",1666700
+ETN,Industrials,"Dublin, Ireland",1551182
+EBAY,Consumer Discretionary,"San Jose, California",1065088
+ECHO,Communication Services,"Englewood, Colorado",1415404
+ECL,Materials,"Saint Paul, Minnesota",31462
+EIX,Utilities,"Rosemead, California",827052
+EW,Health Care,"Irvine, California",1099800
+ELV,Health Care,"Indianapolis, Indiana",1156039
+EME,Industrials,"Norwalk, Connecticut",105634
+EMR,Industrials,"Ferguson, Missouri",32604
+ETR,Utilities,"New Orleans, Louisiana",65984
+EOG,Energy,"Houston, Texas",821189
+EQT,Energy,"Pittsburgh, Pennsylvania",33213
+EFX,Industrials,"Atlanta, Georgia",33185
+EQIX,Real Estate,"Redwood City, California",1101239
+ERIE,Financials,"Erie, Pennsylvania",922621
+ESS,Real Estate,"San Mateo, California",920522
+EL,Consumer Staples,"New York City, New York",1001250
+EG,Financials,"Hamilton, Bermuda",1095073
+EVRG,Utilities,"Kansas City, Missouri",1711269
+P,Information Technology,"Santa Clara, California",1474432
+ES,Utilities,"Hartford, Connecticut",72741
+EXC,Utilities,"Chicago, Illinois",1109357
+EXE,Energy,"Oklahoma City, Oklahoma",895126
+EXPE,Consumer Discretionary,"Seattle, Washington",1324424
+EXPD,Industrials,"Seattle, Washington",746515
+EXR,Real Estate,"Salt Lake City, Utah",1289490
+XOM,Energy,"Irving, Texas",2115436
+FFIV,Information Technology,"Seattle, Washington",1048695
+FDS,Financials,"Norwalk, Connecticut",1013237
+FICO,Information Technology,"Bozeman, Montana",814547
+FAST,Industrials,"Winona, Minnesota",815556
+FRT,Real Estate,"Rockville, Maryland",34903
+FDX,Industrials,"Memphis, Tennessee",1048911
+FDXF,Industrials,"Memphis, Tennessee",2082247
+FERG,Industrials,"Newport News, Virginia",2011641
+FIS,Financials,"Jacksonville, Florida",1136893
+FITB,Financials,"Cincinnati, Ohio",35527
+FSLR,Information Technology,"Tempe, Arizona",1274494
+FE,Utilities,"Akron, Ohio",1031296
+FISV,Financials,"Brookfield, Wisconsin",798354
+FLEX,Information Technology,"Austin, Texas",866374
+F,Consumer Discretionary,"Dearborn, Michigan",37996
+FTNT,Information Technology,"Sunnyvale, California",1262039
+FTV,Industrials,"Everett, Washington",1659166
+FOXA,Communication Services,"New York City, New York",1754301
+FOX,Communication Services,"New York City, New York",1754301
+BEN,Financials,"San Mateo, California",38777
+FCX,Materials,"Phoenix, Arizona",831259
+GRMN,Consumer Discretionary,"Schaffhausen, Switzerland",1121788
+IT,Information Technology,"Stamford, Connecticut",749251
+GE,Industrials,"Evendale, Ohio",40545
+GEHC,Health Care,"Chicago, Illinois",1932393
+GEV,Industrials,"Cambridge, Massachusetts",1996810
+GEN,Information Technology,"Tempe, Arizona",849399
+GNRC,Industrials,"Waukesha, Wisconsin",1474735
+GD,Industrials,"Reston, Virginia",40533
+GIS,Consumer Staples,"Golden Valley, Minnesota",40704
+GM,Consumer Discretionary,"Detroit, Michigan",1467858
+GPC,Consumer Discretionary,"Atlanta, Georgia",40987
+GILD,Health Care,"Foster City, California",882095
+GPN,Financials,"Atlanta, Georgia",1123360
+GL,Financials,"McKinney, Texas",320335
+GDDY,Information Technology,"Tempe, Arizona",1609711
+GS,Financials,"New York City, New York",886982
+HAL,Energy,"Houston, Texas",45012
+HIG,Financials,"Hartford, Connecticut",874766
+HAS,Consumer Discretionary,"Pawtucket, Rhode Island",46080
+HCA,Health Care,"Nashville, Tennessee",860730
+DOC,Real Estate,"Denver, Colorado",765880
+HSIC,Health Care,"Melville, New York",1000228
+HSY,Consumer Staples,"Hershey, Pennsylvania",47111
+HPE,Information Technology,"Houston, Texas",1645590
+HLT,Consumer Discretionary,"Tysons Corner, Virginia",1585689
+HD,Consumer Discretionary,"Atlanta, Georgia",354950
+HONA,Industrials,"Phoenix, Arizona",2089271
+HON,Industrials,"Charlotte, North Carolina",773840
+HRL,Consumer Staples,"Austin, Minnesota",48465
+HST,Real Estate,"Bethesda, Maryland",1070750
+HWM,Industrials,"Pittsburgh, Pennsylvania",4281
+HPQ,Information Technology,"Palo Alto, California",47217
+HUBB,Industrials,"Shelton, Connecticut",48898
+HUM,Health Care,"Louisville, Kentucky",49071
+HBAN,Financials,"Columbus, Ohio; Detroit, Michigan",49196
+HII,Industrials,"Newport News, Virginia",1501585
+IBM,Information Technology,"Armonk, New York",51143
+IEX,Industrials,"Northbrook, Illinois",832101
+IDXX,Health Care,"Westbrook, Maine",874716
+ITW,Industrials,"Glenview, Illinois",49826
+ILMN,Health Care,"San Diego, California",1110803
+INCY,Health Care,"Wilmington, Delaware",879169
+IR,Industrials,"Davidson, North Carolina",1699150
+PODD,Health Care,"Acton, Massachusetts",1145197
+INTC,Information Technology,"Santa Clara, California",50863
+IBKR,Financials,"Greenwich, Connecticut",1381197
+ICE,Financials,"Atlanta, Georgia",1571949
+IFF,Materials,"New York City, New York",51253
+IP,Materials,"Memphis, Tennessee",51434
+INTU,Information Technology,"Mountain View, California",896878
+ISRG,Health Care,"Sunnyvale, California",1035267
+IVZ,Financials,"Atlanta, Georgia",914208
+INVH,Real Estate,"Dallas, Texas",1687229
+IQV,Health Care,"Durham, North Carolina",1478242
+IRM,Real Estate,"Portsmouth, New Hampshire",1020569
+JBHT,Industrials,"Lowell, Arkansas",728535
+JBL,Information Technology,"St. Petersburg, Florida",898293
+JKHY,Financials,"Monett, Missouri",779152
+J,Industrials,"Dallas, Texas",52988
+JNJ,Health Care,"New Brunswick, New Jersey",200406
+JCI,Industrials,"Cork, Ireland",833444
+JPM,Financials,"New York City, New York",19617
+KDP,Consumer Staples,"Burlington, Massachusetts",1418135
+KEY,Financials,"Cleveland, Ohio",91576
+KEYS,Information Technology,"Santa Rosa, California",1601046
+KMB,Consumer Staples,"Irving, Texas",55785
+KIM,Real Estate,"Jericho, New York",879101
+KMI,Energy,"Houston, Texas",1506307
+KKR,Financials,"New York City, New York",1404912
+KLAC,Information Technology,"Milpitas, California",319201
+KHC,Consumer Staples,"Chicago, Illinois; Pittsburgh, Pennsylvania",1637459
+KR,Consumer Staples,"Cincinnati, Ohio",56873
+LHX,Industrials,"Melbourne, Florida",202058
+LH,Health Care,"Burlington, North Carolina",920148
+LRCX,Information Technology,"Fremont, California",707549
+LVS,Consumer Discretionary,"Las Vegas, Nevada",1300514
+LDOS,Industrials,"Reston, Virginia",1336920
+LEN,Consumer Discretionary,"Miami, Florida",920760
+LII,Industrials,"Richardson, Texas",1069202
+LLY,Health Care,"Indianapolis, Indiana",59478
+LIN,Materials,"Guildford, United Kingdom",1707925
+LYV,Communication Services,"Beverly Hills, California",1335258
+LMT,Industrials,"Bethesda, Maryland",936468
+L,Financials,"New York City, New York",60086
+LOW,Consumer Discretionary,"Mooresville, North Carolina",60667
+LULU,Consumer Discretionary,"Vancouver, Canada",1397187
+LITE,Information Technology,"San Jose, California",1633978
+LYB,Materials,"Rotterdam, Netherlands",1489393
+MTB,Financials,"Buffalo, New York",36270
+MPC,Energy,"Findlay, Ohio",1510295
+MAR,Consumer Discretionary,"Bethesda, Maryland",1048286
+MRSH,Financials,"New York City, New York",62709
+MLM,Materials,"Raleigh, North Carolina",916076
+MRVL,Information Technology,"Santa Clara, California",1835632
+MAS,Industrials,"Livonia, Michigan",62996
+MA,Financials,"Harrison, New York",1141391
+MKC,Consumer Staples,"Hunt Valley, Maryland",63754
+MCD,Consumer Discretionary,"Chicago, Illinois",63908
+MCK,Health Care,"Irving, Texas",927653
+MDT,Health Care,"Galway, Ireland",1613103
+MRK,Health Care,"Kenilworth, New Jersey",310158
+META,Communication Services,"Menlo Park, California",1326801
+MET,Financials,"New York City, New York",1099219
+MTD,Health Care,"Columbus, Ohio",1037646
+MGM,Consumer Discretionary,"Paradise, Nevada",789570
+MCHP,Information Technology,"Chandler, Arizona",827054
+MU,Information Technology,"Boise, Idaho",723125
+MSFT,Information Technology,"Redmond, Washington",789019
+MAA,Real Estate,"Memphis, Tennessee",912595
+MRNA,Health Care,"Cambridge, Massachusetts",1682852
+MDLZ,Consumer Staples,"Chicago, Illinois",1103982
+MPWR,Information Technology,"Kirkland, Washington",1280452
+MNST,Consumer Staples,"Corona, California",865752
+MCO,Financials,"New York City, New York",1059556
+MS,Financials,"New York City, New York",895421
+MOS,Materials,"Tampa, Florida",1285785
+MSI,Information Technology,"Chicago, Illinois",68505
+MSCI,Financials,"New York City, New York",1408198
+NDAQ,Financials,"New York City, New York",1120193
+NTAP,Information Technology,"San Jose, California",1002047
+NFLX,Communication Services,"Los Gatos, California",1065280
+NEM,Materials,"Denver, Colorado",1164727
+NWSA,Communication Services,"New York City, New York",1564708
+NWS,Communication Services,"New York City, New York",1564708
+NEE,Utilities,"Juno Beach, Florida",753308
+NKE,Consumer Discretionary,"Washington County, Oregon",320187
+NI,Utilities,"Merrillville, Indiana",1111711
+NDSN,Industrials,"Westlake, Ohio",72331
+NSC,Industrials,"Atlanta, Georgia",702165
+NTRS,Financials,"Chicago, Illinois",73124
+NOC,Industrials,"West Falls Church, Virginia[2]",1133421
+NCLH,Consumer Discretionary,"Miami-Dade County, Florida[3]",1513761
+NRG,Utilities,"Houston, Texas",1013871
+NUE,Materials,"Charlotte, North Carolina",73309
+NVDA,Information Technology,"Santa Clara, California",1045810
+NVR,Consumer Discretionary,"Reston, Virginia",906163
+NXPI,Information Technology,"Eindhoven, Netherlands",1413447
+ORLY,Consumer Discretionary,"Springfield, Missouri",898173
+OXY,Energy,"Houston, Texas",797468
+OKTA,Information Technology,"San Francisco, California",1660134
+ODFL,Industrials,"Thomasville, North Carolina",878927
+OMC,Communication Services,"New York City, New York",29989
+ON,Information Technology,"Phoenix, Arizona",1097864
+OKE,Energy,"Tulsa, Oklahoma",1039684
+ORCL,Information Technology,"Austin, Texas",1341439
+OTIS,Industrials,"Farmington, Connecticut",1781335
+PCAR,Industrials,"Bellevue, Washington",75362
+PKG,Materials,"Lake Forest, Illinois",75677
+PLTR,Information Technology,"Aventura, Florida",1321655
+PANW,Information Technology,"Santa Clara, California",1327567
+PH,Industrials,"Cleveland, Ohio",76334
+PAYX,Industrials,"Penfield, New York",723531
+PYPL,Financials,"San Jose, California",1633917
+PNR,Industrials,"Worsley, United Kingdom",77360
+PEP,Consumer Staples,"Purchase, New York",77476
+PFE,Health Care,"New York City, New York",78003
+PCG,Utilities,"Oakland, California",1004980
+PM,Consumer Staples,"New York City, New York",1413329
+PSX,Energy,"Houston, Texas",1534701
+PNW,Utilities,"Phoenix, Arizona",764622
+PNC,Financials,"Pittsburgh, Pennsylvania",713676
+PPG,Materials,"Pittsburgh, Pennsylvania",79879
+PPL,Utilities,"Allentown, Pennsylvania",922224
+PFG,Financials,"Des Moines, Iowa",1126328
+PG,Consumer Staples,"Cincinnati, Ohio",80424
+PGR,Financials,"Mayfield Village, Ohio",80661
+PLD,Real Estate,"San Francisco, California",1045609
+PRU,Financials,"Newark, New Jersey",1137774
+PTC,Information Technology,"Boston, Massachusetts",857005
+PEG,Utilities,"Newark, New Jersey",788784
+PSA,Real Estate,"Glendale, California",1393311
+PHM,Consumer Discretionary,"Atlanta, Georgia",822416
+Q,Information Technology,"Wilmington, Delaware",2058873
+QCOM,Information Technology,"San Diego, California",804328
+PWR,Industrials,"Houston, Texas",1050915
+DGX,Health Care,"Secaucus, New Jersey",1022079
+RL,Consumer Discretionary,"New York City, New York",1037038
+RJF,Financials,"St. Petersburg, Florida",720005
+RDDT,Communication Services,"San Francisco, California",1713445
+O,Real Estate,"San Diego, California",726728
+REG,Real Estate,"Jacksonville, Florida",910606
+REGN,Health Care,"Tarrytown, New York",872589
+RF,Financials,"Birmingham, Alabama",1281761
+RSG,Industrials,"Phoenix, Arizona",1060391
+RMD,Health Care,"San Diego, California",943819
+RVTY,Health Care,"Waltham, Massachusetts",31791
+HOOD,Financials,"Menlo Park, California",1783879
+ROK,Industrials,"Milwaukee, Wisconsin",1024478
+ROL,Industrials,"Atlanta, Georgia",84839
+ROP,Information Technology,"Sarasota, Florida",882835
+ROST,Consumer Discretionary,"Dublin, California",745732
+RCL,Consumer Discretionary,"Miami, Florida",884887
+RTX,Industrials,"Waltham, Massachusetts",101829
+SPGI,Financials,"New York City, New York",64040
+CRM,Information Technology,"San Francisco, California",1108524
+SNDK,Information Technology,"Milpitas, California",2023554
+SBAC,Real Estate,"Boca Raton, Florida",1034054
+SLB,Energy,"Houston, Texas",87347
+STX,Information Technology,"Dublin, Ireland",1137789
+SRE,Utilities,"San Diego, California",1032208
+NOW,Information Technology,"Santa Clara, California",1373715
+SHW,Materials,"Cleveland, Ohio",89800
+SPG,Real Estate,"Indianapolis, Indiana",1063761
+SKYD,Communication Services,"New York City, New York",2041610
+SWKS,Information Technology,"Irvine, California",4127
+SJM,Consumer Staples,"Orrville, Ohio",91419
+SW,Materials,"Dublin, Ireland",2005951
+SNA,Industrials,"Kenosha, Wisconsin",91440
+SOLV,Health Care,"Saint Paul, Minnesota",1964738
+SO,Utilities,"Atlanta, Georgia",92122
+LUV,Industrials,"Dallas, Texas",92380
+SWK,Industrials,"New Britain, Connecticut",93556
+SBUX,Consumer Discretionary,"Seattle, Washington",829224
+STT,Financials,"Boston, Massachusetts",93751
+STLD,Materials,"Fort Wayne, Indiana",1022671
+STE,Health Care,"Dublin, Ireland",1757898
+SYK,Health Care,"Kalamazoo, Michigan",310764
+SMCI,Information Technology,"San Jose, California",1375365
+SYF,Financials,"Stamford, Connecticut",1601712
+SNPS,Information Technology,"Sunnyvale, California",883241
+SYY,Consumer Staples,"Houston, Texas",96021
+TMUS,Communication Services,"Bellevue, Washington",1283699
+TROW,Financials,"Baltimore, Maryland",1113169
+TTWO,Communication Services,"New York City, New York",946581
+TPR,Consumer Discretionary,"New York City, New York",1116132
+TRGP,Energy,"Houston, Texas",1389170
+TGT,Consumer Staples,"Minneapolis, Minnesota",27419
+TEL,Information Technology,"Galway, Ireland",1385157
+TDY,Information Technology,"Thousand Oaks, California",1094285
+TER,Information Technology,"North Reading, Massachusetts",97210
+TSLA,Consumer Discretionary,"Austin, Texas",1318605
+TXN,Information Technology,"Dallas, Texas",97476
+TPL,Energy,"Dallas, Texas",1811074
+TXT,Industrials,"Providence, Rhode Island",217346
+TMO,Health Care,"Waltham, Massachusetts",97745
+TJX,Consumer Discretionary,"Framingham, Massachusetts",109198
+TKO,Communication Services,"New York City, New York",1973266
+TSCO,Consumer Discretionary,"Brentwood, Tennessee",916365
+TT,Industrials,"Dublin, Ireland",1466258
+TDG,Industrials,"Cleveland, Ohio",1260221
+TRV,Financials,"New York City, New York",86312
+TRMB,Information Technology,"Westminster, Colorado",864749
+TFC,Financials,"Charlotte, North Carolina",92230
+TWLO,Information Technology,"San Francisco, California",1447669
+TYL,Information Technology,"Plano, Texas",860731
+TSN,Consumer Staples,"Springdale, Arkansas",100493
+USB,Financials,"Minneapolis, Minnesota",36104
+UBER,Industrials,"San Francisco, California",1543151
+UDR,Real Estate,"Highlands Ranch, Colorado",74208
+ULTA,Consumer Discretionary,"Bolingbrook, Illinois",1403568
+UNP,Industrials,"Omaha, Nebraska",100885
+UAL,Industrials,"Chicago, Illinois",100517
+UPS,Industrials,"Sandy Springs, Georgia",1090727
+URI,Industrials,"Stamford, Connecticut",1067701
+UNH,Health Care,"Eden Prairie, Minnesota",731766
+UHS,Health Care,"King of Prussia, Pennsylvania",352915
+VLO,Energy,"San Antonio, Texas",1035002
+VEEV,Health Care,"Pleasanton, California",1393052
+VTR,Real Estate,"Chicago, Illinois",740260
+VLTO,Industrials,"Waltham, Massachusetts",1967680
+VRSN,Information Technology,"Reston, Virginia",1014473
+VRSK,Industrials,"Jersey City, New Jersey",1442145
+VZ,Communication Services,"New York City, New York",732712
+VRTX,Health Care,"Boston, Massachusetts",875320
+VRT,Industrials,"Westerville, Ohio",1674101
+VTRS,Health Care,"Pittsburgh, Pennsylvania",1792044
+VICI,Real Estate,"New York City, New York",1705696
+V,Financials,"San Francisco, California",1403161
+VST,Utilities,"Irving, Texas",1692819
+VMRK,Real Estate,"Chicago, Illinois",906107
+VMC,Materials,"Birmingham, Alabama",1396009
+VYLR,Consumer Staples,"Johnston, Iowa",2128626
+WRB,Financials,"Greenwich, Connecticut",11544
+GWW,Industrials,"Lake Forest, Illinois",277135
+WAB,Industrials,"Pittsburgh, Pennsylvania",943452
+WMT,Consumer Staples,"Bentonville, Arkansas",104169
+DIS,Communication Services,"Burbank, California",1744489
+WM,Industrials,"Houston, Texas",823768
+WAT,Health Care,"Milford, Massachusetts",1000697
+WEC,Utilities,"Milwaukee, Wisconsin",783325
+WFC,Financials,"San Francisco, California",72971
+WELL,Real Estate,"Toledo, Ohio",766704
+WST,Health Care,"Exton, Pennsylvania",105770
+WDC,Information Technology,"San Jose, California",106040
+WY,Real Estate,"Seattle, Washington",106535
+WSM,Consumer Discretionary,"San Francisco, California",719955
+WMB,Energy,"Tulsa, Oklahoma",107263
+WTW,Financials,"London, United Kingdom",1140536
+WDAY,Information Technology,"Pleasanton, California",1327811
+WYNN,Consumer Discretionary,"Paradise, Nevada",1174922
+XEL,Utilities,"Minneapolis, Minnesota",72903
+XYL,Industrials,"White Plains, New York",1524472
+YUM,Consumer Discretionary,"Louisville, Kentucky",1041061
+ZBRA,Information Technology,"Lincolnshire, Illinois",877212
+ZBH,Health Care,"Warsaw, Indiana",1136869
+ZTS,Health Care,"Parsippany, New Jersey",1555280
