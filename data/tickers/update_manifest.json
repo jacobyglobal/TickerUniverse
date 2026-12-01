@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-01T02:45:26.162875+00:00",
+  "counts": {
+    "nasdaq100": 101,
+    "russell2000": 1915,
+    "sp500": 503
+  },
+  "changes": {
+    "nasdaq100": {
+      "added": [],
+      "removed": []
+    },
+    "russell2000": {
+      "added": [],
+      "removed": [
+        "ACH",
+        "BIPC",
+        "ITGR",
+        "LXFR",
+        "PCRX",
+        "UTZ"
+      ]
+    },
+    "sp500": {
+      "added": [],
+      "removed": []
+    }
+  },
+  "verification": {
+    "sp500": {
+      "status": "pass",
+      "wikipedia_count": 503,
+      "chartmill_count": 503,
+      "only_wikipedia": [],
+      "only_chartmill": []
+    },
+    "nasdaq100": {
+      "status": "pass",
+      "wikipedia_count": 101,
+      "chartmill_count": 101,
+      "only_wikipedia": [],
+      "only_chartmill": []
+    }
+  },
+  "synced_to": null
+}
