@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:23:02.369444+00:00",
+  "generated_at": "2026-12-08T23:39:06.416329+00:00",
   "counts": {
     "nasdaq100": 101,
     "russell2000": 1912,
@@ -12,21 +12,11 @@
     },
     "russell2000": {
       "added": [],
-      "removed": [
-        "BOW",
-        "DV",
-        "EBMT"
-      ]
+      "removed": []
     },
     "sp500": {
-      "added": [
-        "RKT",
-        "SN"
-      ],
-      "removed": [
-        "AES",
-        "TECH"
-      ]
+      "added": [],
+      "removed": []
     }
   },
   "verification": {
