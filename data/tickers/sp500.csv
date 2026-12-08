@@ -6,7 +6,6 @@ ABBV,Health Care,"North Chicago, Illinois",1551152
 ACN,Information Technology,"Dublin, Ireland",1467373
 ADBE,Information Technology,"San Jose, California",796343
 AMD,Information Technology,"Santa Clara, California",2488
-AES,Utilities,"Arlington, Virginia",874761
 AFL,Financials,"Columbus, Georgia",4977
 A,Health Care,"Santa Clara, California",1090872
 APD,Materials,"Upper Macungie Township, Pennsylvania",2969
@@ -61,7 +60,6 @@ BAX,Health Care,"Deerfield, Illinois",10456
 BDX,Health Care,"Franklin Lakes, New Jersey",10795
 BRK.B,Financials,"Omaha, Nebraska",1067983
 BBY,Consumer Discretionary,"Richfield, Minnesota",764478
-TECH,Health Care,"Minneapolis, Minnesota",842023
 BIIB,Health Care,"Cambridge, Massachusetts",875045
 BLK,Financials,"New York City, New York",2012383
 BX,Financials,"New York City, New York",1393818
@@ -393,6 +391,7 @@ RSG,Industrials,"Phoenix, Arizona",1060391
 RMD,Health Care,"San Diego, California",943819
 RVTY,Health Care,"Waltham, Massachusetts",31791
 HOOD,Financials,"Menlo Park, California",1783879
+RKT,Financials,"Detroit, Michigan",1805284
 ROK,Industrials,"Milwaukee, Wisconsin",1024478
 ROL,Industrials,"Atlanta, Georgia",84839
 ROP,Information Technology,"Sarasota, Florida",882835
@@ -407,6 +406,7 @@ SLB,Energy,"Houston, Texas",87347
 STX,Information Technology,"Dublin, Ireland",1137789
 SRE,Utilities,"San Diego, California",1032208
 NOW,Information Technology,"Santa Clara, California",1373715
+SN,Consumer Discretionary,"Needham, Massachusetts",1957132
 SHW,Materials,"Cleveland, Ohio",89800
 SPG,Real Estate,"Indianapolis, Indiana",1063761
 SKYD,Communication Services,"New York City, New York",2041610
