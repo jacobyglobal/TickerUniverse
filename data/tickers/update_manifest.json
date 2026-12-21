@@ -1,18 +1,33 @@
 {
-  "generated_at": "2026-12-18T17:46:55.403410+00:00",
+  "generated_at": "2026-12-21T21:12:00.912575+00:00",
   "counts": {
     "nasdaq100": 101,
-    "russell2000": 1908,
+    "russell2000": 1906,
     "sp500": 503
   },
   "changes": {
     "nasdaq100": {
-      "added": [],
-      "removed": []
+      "added": [
+        "ANT",
+        "GM",
+        "HLT",
+        "KMB",
+        "MDLN"
+      ],
+      "removed": [
+        "ALNY",
+        "CRWV",
+        "DXCM",
+        "MCHP",
+        "ODFL"
+      ]
     },
     "russell2000": {
       "added": [],
-      "removed": []
+      "removed": [
+        "INV",
+        "SITC"
+      ]
     },
     "sp500": {
       "added": [],
@@ -28,11 +43,23 @@
       "only_chartmill": []
     },
     "nasdaq100": {
-      "status": "pass",
+      "status": "warn",
       "wikipedia_count": 101,
       "chartmill_count": 101,
-      "only_wikipedia": [],
-      "only_chartmill": []
+      "only_wikipedia": [
+        "ANT",
+        "GM",
+        "HLT",
+        "KMB",
+        "MDLN"
+      ],
+      "only_chartmill": [
+        "ALNY",
+        "CRWV",
+        "DXCM",
+        "MCHP",
+        "ODFL"
+      ]
     }
   },
   "synced_to": null
