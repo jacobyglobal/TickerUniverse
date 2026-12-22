@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:12:00.912575+00:00",
+  "generated_at": "2026-12-22T19:29:09.665555+00:00",
   "counts": {
     "nasdaq100": 101,
     "russell2000": 1906,
@@ -7,27 +7,12 @@
   },
   "changes": {
     "nasdaq100": {
-      "added": [
-        "ANT",
-        "GM",
-        "HLT",
-        "KMB",
-        "MDLN"
-      ],
-      "removed": [
-        "ALNY",
-        "CRWV",
-        "DXCM",
-        "MCHP",
-        "ODFL"
-      ]
+      "added": [],
+      "removed": []
     },
     "russell2000": {
       "added": [],
-      "removed": [
-        "INV",
-        "SITC"
-      ]
+      "removed": []
     },
     "sp500": {
       "added": [],
