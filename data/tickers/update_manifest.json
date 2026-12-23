@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:29:09.665555+00:00",
+  "generated_at": "2026-12-23T19:11:29.788082+00:00",
   "counts": {
     "nasdaq100": 101,
     "russell2000": 1906,
@@ -15,17 +15,29 @@
       "removed": []
     },
     "sp500": {
-      "added": [],
-      "removed": []
+      "added": [
+        "LNG",
+        "ROIV"
+      ],
+      "removed": [
+        "ARE",
+        "MOS"
+      ]
     }
   },
   "verification": {
     "sp500": {
-      "status": "pass",
+      "status": "warn",
       "wikipedia_count": 503,
       "chartmill_count": 503,
-      "only_wikipedia": [],
-      "only_chartmill": []
+      "only_wikipedia": [
+        "LNG",
+        "ROIV"
+      ],
+      "only_chartmill": [
+        "ARE",
+        "MOS"
+      ]
     },
     "nasdaq100": {
       "status": "warn",

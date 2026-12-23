@@ -12,7 +12,6 @@ APD,Materials,"Upper Macungie Township, Pennsylvania",2969
 ABNB,Consumer Discretionary,"San Francisco, California",1559720
 AKAM,Information Technology,"Cambridge, Massachusetts",1086222
 ALB,Materials,"Charlotte, North Carolina",915913
-ARE,Real Estate,"Pasadena, California",1035443
 ALGN,Health Care,"Tempe, Arizona",1097149
 ALLE,Industrials,"Dublin, Ireland",1579241
 LNT,Utilities,"Madison, Wisconsin",352541
@@ -96,6 +95,7 @@ CF,Materials,"Deerfield, Illinois",1324404
 CRL,Health Care,"Wilmington, Massachusetts",1100682
 SCHW,Financials,"Westlake, Texas",316709
 CHTR,Communication Services,"Stamford, Connecticut",1091667
+LNG,Energy,"Houston, Texas",3570
 CVX,Energy,"Houston, Texas",93410
 CMG,Consumer Discretionary,"Newport Beach, California",1058090
 CB,Financials,"Zurich, Switzerland",896159
@@ -319,7 +319,6 @@ MPWR,Information Technology,"Kirkland, Washington",1280452
 MNST,Consumer Staples,"Corona, California",865752
 MCO,Financials,"New York City, New York",1059556
 MS,Financials,"New York City, New York",895421
-MOS,Materials,"Tampa, Florida",1285785
 MSI,Information Technology,"Chicago, Illinois",68505
 MSCI,Financials,"New York City, New York",1408198
 NDAQ,Financials,"New York City, New York",1120193
@@ -393,6 +392,7 @@ RVTY,Health Care,"Waltham, Massachusetts",31791
 HOOD,Financials,"Menlo Park, California",1783879
 RKT,Financials,"Detroit, Michigan",1805284
 ROK,Industrials,"Milwaukee, Wisconsin",1024478
+ROIV,Health Care,"New York City, New York",1635088
 ROL,Industrials,"Atlanta, Georgia",84839
 ROP,Information Technology,"Sarasota, Florida",882835
 ROST,Consumer Discretionary,"Dublin, California",745732
