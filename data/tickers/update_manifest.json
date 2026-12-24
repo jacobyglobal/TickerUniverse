@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:11:29.788082+00:00",
+  "generated_at": "2026-12-24T19:00:19.587081+00:00",
   "counts": {
     "nasdaq100": 101,
     "russell2000": 1906,
@@ -15,14 +15,8 @@
       "removed": []
     },
     "sp500": {
-      "added": [
-        "LNG",
-        "ROIV"
-      ],
-      "removed": [
-        "ARE",
-        "MOS"
-      ]
+      "added": [],
+      "removed": []
     }
   },
   "verification": {
